@@ -1,0 +1,14 @@
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\bin\Debug\net10.0\Notassalon.exe
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\bin\Debug\net10.0\Notassalon.deps.json
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\bin\Debug\net10.0\Notassalon.runtimeconfig.json
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\bin\Debug\net10.0\Notassalon.dll
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\bin\Debug\net10.0\Notassalon.pdb
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.AssemblyInfoInputs.cache
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.AssemblyInfo.cs
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.csproj.CoreCompileInputs.cache
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.dll
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\refint\Notassalon.dll
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.pdb
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\Notassalon.genruntimeconfig.cache
+C:\Users\liosa\OneDrive\Escritorio\Notassalon\obj\Debug\net10.0\ref\Notassalon.dll
